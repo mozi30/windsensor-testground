@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg-configuration.schema.json",
+  "default-registry": {
+    "kind": "builtin",
+    "baseline": "3508985146f1b1d248c67ead13f8f54be5b4f5da"
+  },
+  "registries": [
+    {
+      "kind": "git",
+      "baseline": "1aa341c10acc4bc943c2653f90399e7527b137de",
+      "repository": "https://github.com/fantana21/vcpkg-registry",
+      "packages": [
+        "bgapi",
+        "bullseye-ballistic-simulator",
+        "cmdline",
+        "cpp-mjpeg-streamer",
+        "livox-sdk",
+        "mount-control-unit",
+        "namedtype",
+        "quantnd"
+      ]
+    }
+  ]
+}
